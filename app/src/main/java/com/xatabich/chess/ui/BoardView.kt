@@ -13,6 +13,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shadow
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -72,11 +73,11 @@ fun PieceGlyph(piece: Piece, style: PieceStyle, size: TextUnit) {
         text = pieceGlyph(piece),
         color = if (white) style.white else style.black,
         fontSize = size,
-        shadow = Shadow(
+        style = TextStyle(shadow = Shadow(
             color = if (white) style.whiteShadow else style.blackShadow,
             offset = Offset(1f, 1f),
             blurRadius = 4f
-        )
+        ))
     )
 }
 
